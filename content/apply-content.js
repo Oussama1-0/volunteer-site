@@ -274,6 +274,45 @@
     });
   }
 
+  function replaceCategoriesWithReviews() {
+    const heading = Array.from(document.querySelectorAll('h2.section-title')).find((el) =>
+      el.textContent.replace(/\s+/g, ' ').trim() === '\u0627\u0628\u062f\u0623 \u0645\u0646 \u0645\u0627 \u064a\u0644\u0647\u0645\u0643'
+    );
+    const oldSection = heading?.closest('section');
+    if (!oldSection) return;
+
+    const section = document.createElement('section');
+    section.className = 'container-khotwa section-block';
+    section.setAttribute('aria-labelledby', 'participant-reviews-title');
+
+    const wrapper = document.createElement('div');
+    wrapper.className = 'rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8';
+
+    const eyebrow = document.createElement('span');
+    eyebrow.className = 'eyebrow';
+    eyebrow.textContent = '\u062a\u062c\u0627\u0631\u0628 \u0645\u0646 \u062e\u0637\u0648\u0629';
+
+    const title = document.createElement('h2');
+    title.id = 'participant-reviews-title';
+    title.className = 'section-title mt-2';
+    title.textContent = '\u0622\u0631\u0627\u0621 \u0627\u0644\u0645\u0634\u0627\u0631\u0643\u064a\u0646';
+
+    const message = document.createElement('p');
+    message.className = 'mt-3 max-w-2xl text-sm leading-7 text-slate-600';
+    message.textContent = '\u0646\u0646\u0634\u0631 \u0647\u0646\u0627 \u062a\u062c\u0627\u0631\u0628 \u062d\u0642\u064a\u0642\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u062d\u0642\u0642 \u0645\u0646\u0647\u0627 \u0648\u0627\u0644\u062d\u0635\u0648\u0644 \u0639\u0644\u0649 \u0645\u0648\u0627\u0641\u0642\u0629 \u0623\u0635\u062d\u0627\u0628\u0647\u0627. \u0644\u0627 \u062a\u0648\u062c\u062f \u0645\u0631\u0627\u062c\u0639\u0627\u062a \u0645\u0646\u0634\u0648\u0631\u0629 \u062d\u0627\u0644\u064a\u064b\u0627.';
+
+    const link = document.createElement('a');
+    link.className = 'btn-primary mt-5 inline-flex';
+    link.href = 'https://wa.me/212630878623?text=' + encodeURIComponent('\u0623\u0631\u063a\u0628 \u0641\u064a \u0645\u0634\u0627\u0631\u0643\u0629 \u062a\u062c\u0631\u0628\u062a\u064a \u0645\u0639 \u062e\u0637\u0648\u0629');
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = '\u0634\u0627\u0631\u0643\u0646\u0627 \u062a\u062c\u0631\u0628\u062a\u0643';
+
+    wrapper.append(eyebrow, title, message, link);
+    section.appendChild(wrapper);
+    oldSection.replaceWith(section);
+  }
+
   let applying = false;
   async function run() {
     if (applying) return;
@@ -282,6 +321,7 @@
       const [site, opps] = await Promise.all([loadJSON(SITE_URL), loadJSON(OPP_URL)]);
       applySite(site);
       applyOpps(opps);
+      replaceCategoriesWithReviews();
     } finally {
       applying = false;
     }
