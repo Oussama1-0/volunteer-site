@@ -1,0 +1,184 @@
+backend:
+  name: github
+  repo: Oussama1-0/volunteer-site
+  branch: main
+  # Optional: set base_url to your Sveltia CMS OAuth proxy (Cloudflare Worker) for "Login with GitHub" button.
+  # Without it, you can still log in using a GitHub Personal Access Token (PAT).
+  # base_url: https://sveltia-cms-auth.<your-subdomain>.workers.dev
+
+# Where uploaded images are saved in the repo
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+# Publish commits directly to main (Cloudflare Pages will auto-deploy)
+publish_mode: simple
+
+locale: "ar"
+
+slug:
+  encoding: "unicode"
+  clean_accents: false
+
+collections:
+  - name: "settings"
+    label: "إعدادات الموقع"
+    files:
+      - name: "site"
+        label: "محتوى الموقع العام"
+        file: "content/site.json"
+        format: "json"
+        fields:
+          - label: "الهوية والعلامة"
+            name: "brand"
+            widget: "object"
+            fields:
+              - { label: "اسم الموقع (عربي)", name: "name", widget: "string" }
+              - { label: "الاسم باللاتينية", name: "nameLatin", widget: "string" }
+              - { label: "السطر التعريفي (الشريط العلوي)", name: "tagline", widget: "string" }
+              - { label: "وصف الفوتر", name: "footerDescription", widget: "text" }
+              - { label: "حقوق النشر", name: "copyright", widget: "string" }
+              - { label: "جملة ختامية الفوتر", name: "footerNote", widget: "string" }
+
+          - label: "التواصل"
+            name: "contact"
+            widget: "object"
+            fields:
+              - { label: "رقم واتساب (دولي بدون +)", name: "whatsappNumber", widget: "string" }
+              - { label: "رقم واتساب (للعرض)", name: "whatsappDisplay", widget: "string" }
+              - { label: "رابط واتساب", name: "whatsappLink", widget: "string" }
+              - { label: "الموقع/النص", name: "location", widget: "string" }
+
+          - label: "قسم الهيرو (الواجهة)"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "العنوان الصغير (Eyebrow)", name: "eyebrow", widget: "string" }
+              - { label: "العنوان الرئيسي", name: "title", widget: "string" }
+              - { label: "العنوان المميز (ملون)", name: "titleHighlight", widget: "string" }
+              - { label: "الوصف", name: "description", widget: "text" }
+              - { label: "نص الزر الأساسي", name: "primaryCtaText", widget: "string" }
+              - { label: "رابط الزر الأساسي", name: "primaryCtaLink", widget: "string" }
+              - { label: "نص الزر الثانوي", name: "secondaryCtaText", widget: "string" }
+              - { label: "رابط الزر الثانوي", name: "secondaryCtaLink", widget: "string" }
+              - { label: "صورة الهيرو", name: "image", widget: "image" }
+              - { label: "النص البديل للصورة (Alt)", name: "imageAlt", widget: "string" }
+              - { label: "عنوان على الصورة", name: "imageTitle", widget: "string" }
+              - { label: "نص تحت عنوان الصورة", name: "imageSubtitle", widget: "string" }
+              - { label: "عنوان البطاقة العائمة", name: "floatingTitle", widget: "string" }
+              - { label: "نص البطاقة العائمة", name: "floatingText", widget: "text" }
+              - { label: "نص رابط البطاقة العائمة", name: "floatingLinkText", widget: "string" }
+              - { label: "رابط البطاقة العائمة", name: "floatingLink", widget: "string" }
+              - label: "الإحصائيات/النقاط السريعة"
+                name: "stats"
+                widget: "list"
+                field: { label: "نقطة", name: "stat", widget: "string" }
+
+          - label: "روابط سريعة (تحت الهيرو)"
+            name: "quickLinks"
+            widget: "list"
+            fields:
+              - { label: "النص", name: "label", widget: "string" }
+              - { label: "الرابط", name: "link", widget: "string" }
+
+          - label: "قسم الفئات"
+            name: "categoriesSection"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "العنوان", name: "title", widget: "string" }
+              - { label: "العنوان المميز", name: "titleHighlight", widget: "string" }
+              - { label: "الوصف", name: "subtitle", widget: "string" }
+              - { label: "نص عرض الكل", name: "viewAllText", widget: "string" }
+              - { label: "رابط عرض الكل", name: "viewAllLink", widget: "string" }
+
+          - label: "بطاقات الفئات"
+            name: "categories"
+            widget: "list"
+            fields:
+              - { label: "العنوان", name: "title", widget: "string" }
+              - { label: "الوصف", name: "description", widget: "text" }
+              - { label: "الصورة", name: "image", widget: "image" }
+              - { label: "الرابط", name: "link", widget: "string" }
+              - { label: "نص الزر", name: "ctaText", widget: "string" }
+
+          - label: "قسم لماذا خطوة"
+            name: "whySection"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "العنوان", name: "title", widget: "string" }
+              - { label: "العنوان المميز", name: "titleHighlight", widget: "string" }
+              - { label: "الوصف", name: "description", widget: "text" }
+              - { label: "ملاحظة", name: "note", widget: "text" }
+              - label: "العناصر"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "العنوان", name: "title", widget: "string" }
+                  - { label: "الوصف", name: "description", widget: "text" }
+
+          - label: "قسم كيف تبدأ"
+            name: "howSection"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "العنوان", name: "title", widget: "string" }
+              - { label: "نص الزر", name: "ctaText", widget: "string" }
+              - { label: "رابط الزر", name: "ctaLink", widget: "string" }
+              - label: "الخطوات"
+                name: "steps"
+                widget: "list"
+                fields:
+                  - { label: "الرقم", name: "number", widget: "string" }
+                  - { label: "العنوان", name: "title", widget: "string" }
+                  - { label: "الوصف", name: "description", widget: "text" }
+
+          - label: "قسم الدعوة للعمل (CTA)"
+            name: "ctaSection"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "العنوان", name: "title", widget: "string" }
+              - { label: "الوصف", name: "description", widget: "text" }
+              - { label: "نص الزر", name: "buttonText", widget: "string" }
+              - { label: "رابط الزر", name: "buttonLink", widget: "string" }
+
+  - name: "opportunities"
+    label: "الفرص"
+    files:
+      - name: "opportunities"
+        label: "إدارة الفرص"
+        file: "content/opportunities.json"
+        format: "json"
+        fields:
+          - label: "إعدادات قسم الفرص المميزة"
+            name: "section"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "العنوان", name: "title", widget: "string" }
+              - { label: "العنوان المميز", name: "titleHighlight", widget: "string" }
+              - { label: "نص عرض الكل", name: "viewAllText", widget: "string" }
+              - { label: "رابط عرض الكل", name: "viewAllLink", widget: "string" }
+          - label: "إعدادات قسم أحدث الفرص"
+            name: "latestSection"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "العنوان", name: "title", widget: "string" }
+              - { label: "العنوان المميز", name: "titleHighlight", widget: "string" }
+          - { label: "نص زر البطاقة", name: "cardCtaText", widget: "string" }
+          - { label: "نص زر تحميل المزيد", name: "loadMoreText", widget: "string" }
+          - label: "قائمة الفرص"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.country}}"
+            fields:
+              - { label: "اسم الفرصة", name: "title", widget: "string" }
+              - { label: "الفئة", name: "category", widget: "string" }
+              - { label: "الدولة", name: "country", widget: "string" }
+              - { label: "الوصف", name: "description", widget: "text" }
+              - { label: "الصورة", name: "image", widget: "image" }
+              - { label: "رابط التفاصيل (داخلي)", name: "link", widget: "string" }
+              - { label: "السعر (اختياري)", name: "price", widget: "string", required: false }
+              - { label: "مميزة؟", name: "featured", widget: "boolean", default: false, required: false }

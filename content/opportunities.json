@@ -1,0 +1,138 @@
+{
+  "section": {
+    "eyebrow": "مختارة لك",
+    "title": "فرص مميزة",
+    "titleHighlight": "مميزة",
+    "viewAllText": "عرض كل الفرص المميزة",
+    "viewAllLink": "/opportunities?featured=1"
+  },
+  "latestSection": {
+    "eyebrow": "أضيفت حديثاً",
+    "title": "أحدث الفرص",
+    "titleHighlight": "الفرص"
+  },
+  "cardCtaText": "عرض التفاصيل",
+  "loadMoreText": "تحميل المزيد",
+  "items": [
+    {
+      "title": "SCI Germany",
+      "category": "العمل المجتمعي والإدماج",
+      "country": "ألمانيا",
+      "description": "تنظيم مخيمات التطوع والتواصل. فرصة تطوعية في ألمانيا، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/cat-funded.jpg",
+      "link": "/opportunity/sci-germany-germany",
+      "price": "",
+      "featured": true
+    },
+    {
+      "title": "Meeting Europe",
+      "category": "الشباب والثقافة",
+      "country": "ألمانيا",
+      "description": "الأنشطة الثقافية والشبابية. فرصة تطوعية في ألمانيا، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/cat-exchange.jpg",
+      "link": "/opportunity/meeting-europe-germany",
+      "price": "",
+      "featured": true
+    },
+    {
+      "title": "Sustainable Lifestyle",
+      "category": "البيئة والاستدامة",
+      "country": "التشيك",
+      "description": "البيئة والحياة المستدامة. فرصة تطوعية في التشيك، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/cat-europe.jpg",
+      "link": "/opportunity/sustainable-lifestyle-czechia",
+      "price": "",
+      "featured": true
+    },
+    {
+      "title": "Ecoconstruction Teams",
+      "category": "البيئة والاستدامة",
+      "country": "السويد",
+      "description": "البناء البيئي والعمل اليدوي. فرصة تطوعية في السويد، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/cat-esc.jpg",
+      "link": "/opportunity/ecoconstruction-teams-sweden",
+      "price": "",
+      "featured": true
+    },
+    {
+      "title": "Seeds of Hope",
+      "category": "العمل المجتمعي والإدماج",
+      "country": "فرنسا",
+      "description": "الإدماج الاجتماعي والأنشطة المجتمعية. فرصة تطوعية في فرنسا، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/cat-funded.jpg",
+      "link": "/opportunity/seeds-of-hope-france",
+      "price": "",
+      "featured": true
+    },
+    {
+      "title": "Spring Teams",
+      "category": "البيئة والاستدامة",
+      "country": "السويد",
+      "description": "الزراعة والبيئة والعمل الجماعي. فرصة تطوعية في السويد، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/cat-esc.jpg",
+      "link": "/opportunity/spring-teams-sweden",
+      "price": "",
+      "featured": true
+    },
+    {
+      "title": "Educational, Digital and Cultural Activities",
+      "category": "التعليم والأنشطة",
+      "country": "المغرب",
+      "description": "التعليم والأنشطة الرقمية والثقافية. فرصة تطوعية في المغرب، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/opp-prague.jpg",
+      "link": "/opportunity/educational-digital-and-cultural-activities-morocco",
+      "price": "",
+      "featured": false
+    },
+    {
+      "title": "Education and Awareness",
+      "category": "التعليم والأنشطة",
+      "country": "المغرب",
+      "description": "التعليم والتوعية والتنشيط. فرصة تطوعية في المغرب، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/opp-poland.jpg",
+      "link": "/opportunity/education-and-awareness-morocco",
+      "price": "",
+      "featured": false
+    },
+    {
+      "title": "Volunteering in Oumifiss",
+      "category": "العمل المجتمعي والإدماج",
+      "country": "المغرب",
+      "description": "أنشطة مجتمعية. فرصة تطوعية في المغرب، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/opp-netherlands.jpg",
+      "link": "/opportunity/volunteering-in-oumifiss-morocco",
+      "price": "",
+      "featured": false
+    },
+    {
+      "title": "ESC Breña Alta",
+      "category": "العمل المجتمعي والإدماج",
+      "country": "إسبانيا",
+      "description": "الأنشطة البلدية والثقافية. فرصة تطوعية في إسبانيا، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/opp-lisbon.jpg",
+      "link": "/opportunity/esc-brea-alta-spain",
+      "price": "",
+      "featured": false
+    },
+    {
+      "title": "Green and Inclusive",
+      "category": "البيئة والاستدامة",
+      "country": "رومانيا",
+      "description": "البيئة والإدماج الاجتماعي. فرصة تطوعية في رومانيا، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/opp-italy.jpg",
+      "link": "/opportunity/green-and-inclusive-romania",
+      "price": "",
+      "featured": false
+    },
+    {
+      "title": "Live for Sport",
+      "category": "الرياضة والتضامن",
+      "country": "رومانيا",
+      "description": "الرياضة والتضامن. فرصة تطوعية في رومانيا، راجع تفاصيل المشاركة والشروط عبر الرابط الرسمي.",
+      "image": "/images/opp-ireland.jpg",
+      "link": "/opportunity/live-for-sport-romania",
+      "price": "",
+      "featured": false
+    }
+  ]
+}
