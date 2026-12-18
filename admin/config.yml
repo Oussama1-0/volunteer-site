@@ -2,9 +2,9 @@ backend:
   name: github
   repo: Oussama1-0/volunteer-site
   branch: main
-  # Optional: set base_url to your Sveltia CMS OAuth proxy (Cloudflare Worker) for "Login with GitHub" button.
-  # Without it, you can still log in using a GitHub Personal Access Token (PAT).
-  # base_url: https://sveltia-cms-auth.<your-subdomain>.workers.dev
+  base_url: https://sveltia-cms-auth.oussama-laadimi8.workers.dev
+  # OAuth proxy is deployed on Cloudflare Workers (free). 
+  # Requires GitHub OAuth App secrets to be set on the worker (GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET).
 
 # Where uploaded images are saved in the repo
 media_folder: "images/uploads"
