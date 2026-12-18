@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "خطوة",
-    "nameLatin": "KHOTWA",
+    "nameLatin": "KHOTWA TEST",
     "tagline": "مبادرة شبابية تشجعك على اكتشاف فرص دولية وبناء مستقبل أوسع",
     "footerDescription": "مبادرة شبابية تساعدك على اكتشاف فرص دولية والاقتراب منها بخطوة بسيطة. نؤمن أن تجربة جديدة قد تفتح لك باباً للتعلم والثقة ومستقبل أوسع.",
     "copyright": "© 2026 خطوة | KHOTWA. جميع الحقوق محفوظة.",
@@ -37,9 +37,18 @@
     ]
   },
   "quickLinks": [
-    { "label": "كل الفرص", "link": "/opportunities" },
-    { "label": "التطوع في أوروبا", "link": "/volunteering/europe" },
-    { "label": "تطوع قصير المدى", "link": "/short-term" }
+    {
+      "label": "كل الفرص",
+      "link": "/opportunities"
+    },
+    {
+      "label": "التطوع في أوروبا",
+      "link": "/volunteering/europe"
+    },
+    {
+      "label": "تطوع قصير المدى",
+      "link": "/short-term"
+    }
   ],
   "categoriesSection": {
     "eyebrow": "اختر مسارك",
